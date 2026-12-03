@@ -483,11 +483,11 @@ datum,bundesland,rechtsform,anzahl
 2026-11-26,Tirol,Einzelperson,1
 2026-11-26,Vorarlberg,GmbH,1
 2026-11-26,Wien,GmbH,1
-2026-11-27,Niederösterreich,Einzelperson,3
+2026-11-27,Niederösterreich,Einzelperson,4
 2026-11-27,Niederösterreich,GmbH,1
 2026-11-27,Steiermark,GmbH & Co KG,1
 2026-11-27,Wien,Einzelperson,1
-2026-11-27,Wien,GmbH,3
+2026-11-27,Wien,GmbH,4
 2026-11-30,Burgenland,Einzelperson,1
 2026-11-30,Niederösterreich,Einzelperson,2
 2026-11-30,Niederösterreich,GmbH,5
@@ -524,8 +524,9 @@ datum,bundesland,rechtsform,anzahl
 2026-12-02,Niederösterreich,GmbH,1
 2026-12-02,Niederösterreich,e.U.,1
 2026-12-02,Oberösterreich,Einzelperson,3
-2026-12-02,Oberösterreich,GmbH,1
+2026-12-02,Oberösterreich,GmbH,2
 2026-12-02,Salzburg,Einzelperson,1
+2026-12-02,Steiermark,Einzelperson,1
 2026-12-02,Steiermark,GmbH,1
 2026-12-02,Steiermark,Verein,1
 2026-12-02,Tirol,Einzelperson,1
@@ -533,4 +534,17 @@ datum,bundesland,rechtsform,anzahl
 2026-12-02,Wien,Einzelperson,1
 2026-12-02,Wien,GmbH,2
 2026-12-02,Wien,OG,1
+2026-12-03,Kärnten,Einzelperson,2
+2026-12-03,Niederösterreich,Einzelperson,1
+2026-12-03,Niederösterreich,GmbH,1
+2026-12-03,Oberösterreich,Einzelperson,1
+2026-12-03,Oberösterreich,GmbH,1
+2026-12-03,Oberösterreich,e.U.,2
+2026-12-03,Salzburg,Einzelperson,1
+2026-12-03,Salzburg,GmbH,1
+2026-12-03,Steiermark,GmbH,2
+2026-12-03,Wien,Einzelperson,3
+2026-12-03,Wien,GmbH,2
 2027-11-18,Wien,GmbH,1
+2027-12-03,Niederösterreich,GmbH,1
+2027-12-03,Niederösterreich,Verlassenschaft,1
