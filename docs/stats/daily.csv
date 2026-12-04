@@ -535,7 +535,7 @@ datum,bundesland,rechtsform,anzahl
 2026-12-02,Wien,GmbH,2
 2026-12-02,Wien,OG,1
 2026-12-03,Kärnten,Einzelperson,2
-2026-12-03,Niederösterreich,Einzelperson,1
+2026-12-03,Niederösterreich,Einzelperson,2
 2026-12-03,Niederösterreich,GmbH,1
 2026-12-03,Oberösterreich,Einzelperson,1
 2026-12-03,Oberösterreich,GmbH,1
@@ -545,6 +545,8 @@ datum,bundesland,rechtsform,anzahl
 2026-12-03,Steiermark,GmbH,2
 2026-12-03,Wien,Einzelperson,3
 2026-12-03,Wien,GmbH,2
+2026-12-04,Niederösterreich,GmbH,2
+2026-12-04,Oberösterreich,Einzelperson,1
 2027-11-18,Wien,GmbH,1
 2027-12-03,Niederösterreich,GmbH,1
 2027-12-03,Niederösterreich,Verlassenschaft,1

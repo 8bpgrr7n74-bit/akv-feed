@@ -5,7 +5,7 @@
   <link rel="self" href="https://8bpgrr7n74-bit.github.io/akv-feed/feed.xml"/>
   <id>https://www.akv.at/insolvenzticker</id>
   <author><name>AKV EUROPA</name></author>
-  <updated>2026-12-03T19:35:23Z</updated>
+  <updated>2026-12-04T10:17:45Z</updated>
   <entry>
     <title>Bamberger - Event GmbH</title>
     <link href="https://www.akv.at/insolvenz/1560507-bamberger-event-gmbh"/>
@@ -21,6 +21,38 @@
     <updated>2027-12-03T00:00:00Z</updated>
     <category term="Niederösterreich"/>
     <summary>Eröffnung: 03.12.2027 · 14 S 165/26v · Landesgericht St. Pölten</summary>
+  </entry>
+  <entry>
+    <title>MSC Immobilien GmbH</title>
+    <link href="https://www.akv.at/insolvenz/1560611-msc-immobilien-gmbh"/>
+    <id>https://www.akv.at/insolvenz/1560611-msc-immobilien-gmbh</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="Niederösterreich"/>
+    <summary>Eröffnung: 04.12.2026 · 14 S 168/26k · Landesgericht St. Pölten</summary>
+  </entry>
+  <entry>
+    <title>Petko Macanovic</title>
+    <link href="https://www.akv.at/insolvenz/1560595-petko-macanovic"/>
+    <id>https://www.akv.at/insolvenz/1560595-petko-macanovic</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="Oberösterreich"/>
+    <summary>Eröffnung: 04.12.2026 · 13 S 68/26h · Landesgericht Linz</summary>
+  </entry>
+  <entry>
+    <title>Bauer &amp; Murg GmbH</title>
+    <link href="https://www.akv.at/insolvenz/1560572-bauer-und-murg-gmbh"/>
+    <id>https://www.akv.at/insolvenz/1560572-bauer-und-murg-gmbh</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="Niederösterreich"/>
+    <summary>Eröffnung: 04.12.2026 · 14 S 167/26p · Landesgericht St. Pölten</summary>
+  </entry>
+  <entry>
+    <title>Burak Karadag, Restaurants und Gaststätten</title>
+    <link href="https://www.akv.at/insolvenz/1560562-burak-karadag-restaurants-und-gaststaetten"/>
+    <id>https://www.akv.at/insolvenz/1560562-burak-karadag-restaurants-und-gaststaetten</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <category term="Niederösterreich"/>
+    <summary>Eröffnung: 03.12.2026 · 10 S 111/26s · Landesgericht Wiener Neustadt</summary>
   </entry>
   <entry>
     <title>Almir Aldzic</title>
@@ -773,37 +805,5 @@
     <updated>2026-11-27T00:00:00Z</updated>
     <category term="Wien"/>
     <summary>Eröffnung: 27.11.2026 · 5 S 185/26d · Handelsgericht Wien</summary>
-  </entry>
-  <entry>
-    <title>Muhidin Vrazalica, Geschäftsführer</title>
-    <link href="https://www.akv.at/insolvenz/1559678-muhidin-vrazalica-geschaeftsfuehrer"/>
-    <id>https://www.akv.at/insolvenz/1559678-muhidin-vrazalica-geschaeftsfuehrer</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="Niederösterreich"/>
-    <summary>Eröffnung: 27.11.2026 · 9 S 57/26v · Landesgericht Krems an der Donau</summary>
-  </entry>
-  <entry>
-    <title>H13 Immobilienprojekt GmbH</title>
-    <link href="https://www.akv.at/insolvenz/1559670-h13-immobilienprojekt-gmbh"/>
-    <id>https://www.akv.at/insolvenz/1559670-h13-immobilienprojekt-gmbh</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="Wien"/>
-    <summary>Eröffnung: 27.11.2026 · 2 S 179/26z · Handelsgericht Wien</summary>
-  </entry>
-  <entry>
-    <title>Pura Vida Projekt GmbH &amp; Co KG</title>
-    <link href="https://www.akv.at/insolvenz/1559663-pura-vida-projekt-gmbh-und-co-kg"/>
-    <id>https://www.akv.at/insolvenz/1559663-pura-vida-projekt-gmbh-und-co-kg</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="Steiermark"/>
-    <summary>Eröffnung: 27.11.2026 · 25 S 230/26z · Landesgericht für ZRS Graz Abt. 25</summary>
-  </entry>
-  <entry>
-    <title>Semanur Varol-Kaplan, Fleischgroßhandel</title>
-    <link href="https://www.akv.at/insolvenz/1559632-semanur-varol-kaplan-fleischgrosshandel"/>
-    <id>https://www.akv.at/insolvenz/1559632-semanur-varol-kaplan-fleischgrosshandel</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="Niederösterreich"/>
-    <summary>Eröffnung: 27.11.2026 · 36 S 182/26w · Landesgericht Korneuburg</summary>
   </entry>
 </feed>
