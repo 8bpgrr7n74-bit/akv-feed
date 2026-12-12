@@ -5,7 +5,7 @@
   <link rel="self" href="https://8bpgrr7n74-bit.github.io/akv-feed/feed.xml"/>
   <id>https://www.akv.at/insolvenzticker</id>
   <author><name>AKV EUROPA</name></author>
-  <updated>2026-12-12T05:55:29Z</updated>
+  <updated>2026-12-12T22:21:01Z</updated>
   <entry>
     <title>KTF Klima Taskforce GmbH in Liqu.</title>
     <link href="https://www.akv.at/insolvenz/1561291-ktf-klima-taskforce-gmbh-in-liqu"/>
@@ -77,6 +77,14 @@
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="Steiermark"/>
     <summary>Eröffnung: 11.12.2026 · 26 S 17/26h · Landesgericht für ZRS Graz Abt. 26</summary>
+  </entry>
+  <entry>
+    <title>Glavassevich Wintergärtner GmbH</title>
+    <link href="https://www.akv.at/insolvenz/1561129-glavassevich-wintergaertner-gmbh"/>
+    <id>https://www.akv.at/insolvenz/1561129-glavassevich-wintergaertner-gmbh</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Steiermark"/>
+    <summary>Eröffnung: 11.12.2026 · 27 S 231/26m · Landesgericht für ZRS Graz Abt. 27</summary>
   </entry>
   <entry>
     <title>Leoben Mühltalerstraße 1 Projektentwicklungs GmbH &amp; Co KG</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-03T00:00:00Z</updated>
     <category term="Oberösterreich"/>
     <summary>Eröffnung: 03.12.2026 · 17 S 54/26m · Landesgericht Ried im Innkreis</summary>
-  </entry>
-  <entry>
-    <title>Khan Lebensmittel GmbH</title>
-    <link href="https://www.akv.at/insolvenz/1560488-khan-lebensmittel-gmbh"/>
-    <id>https://www.akv.at/insolvenz/1560488-khan-lebensmittel-gmbh</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="Steiermark"/>
-    <summary>Eröffnung: 03.12.2026 · 26 S 16/26m · Landesgericht für ZRS Graz Abt. 26</summary>
   </entry>
 </feed>
