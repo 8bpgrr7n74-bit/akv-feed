@@ -5,7 +5,23 @@
   <link rel="self" href="https://8bpgrr7n74-bit.github.io/akv-feed/feed.xml"/>
   <id>https://www.akv.at/insolvenzticker</id>
   <author><name>AKV EUROPA</name></author>
-  <updated>2026-12-11T12:04:43Z</updated>
+  <updated>2026-12-12T05:55:29Z</updated>
+  <entry>
+    <title>KTF Klima Taskforce GmbH in Liqu.</title>
+    <link href="https://www.akv.at/insolvenz/1561291-ktf-klima-taskforce-gmbh-in-liqu"/>
+    <id>https://www.akv.at/insolvenz/1561291-ktf-klima-taskforce-gmbh-in-liqu</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Steiermark"/>
+    <summary>Eröffnung: 11.12.2026 · 27 S 233/26f · Landesgericht für ZRS Graz Abt. 27</summary>
+  </entry>
+  <entry>
+    <title>Stirtec GmbH</title>
+    <link href="https://www.akv.at/insolvenz/1561276-stirtec-gmbh"/>
+    <id>https://www.akv.at/insolvenz/1561276-stirtec-gmbh</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Steiermark"/>
+    <summary>Eröffnung: 11.12.2026 · 27 S 232/26h · Landesgericht für ZRS Graz Abt. 27</summary>
+  </entry>
   <entry>
     <title>Seasy GmbH</title>
     <link href="https://www.akv.at/insolvenz/1561268-seasy-gmbh"/>
@@ -61,6 +77,14 @@
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="Steiermark"/>
     <summary>Eröffnung: 11.12.2026 · 26 S 17/26h · Landesgericht für ZRS Graz Abt. 26</summary>
+  </entry>
+  <entry>
+    <title>Leoben Mühltalerstraße 1 Projektentwicklungs GmbH &amp; Co KG</title>
+    <link href="https://www.akv.at/insolvenz/1561285-leoben-muehltalerstrasse-1-projektentwicklungs-gmbh-und-co-kg"/>
+    <id>https://www.akv.at/insolvenz/1561285-leoben-muehltalerstrasse-1-projektentwicklungs-gmbh-und-co-kg</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Steiermark"/>
+    <summary>Eröffnung: 10.12.2026 · 27 S 234/26b · Landesgericht für ZRS Graz Abt. 27</summary>
   </entry>
   <entry>
     <title>KIIN United GmbH</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-03T00:00:00Z</updated>
     <category term="Steiermark"/>
     <summary>Eröffnung: 03.12.2026 · 26 S 16/26m · Landesgericht für ZRS Graz Abt. 26</summary>
-  </entry>
-  <entry>
-    <title>Thomas Kostal, Verlassenschaft nach dem am 22.09.2026 verstorbenen</title>
-    <link href="https://www.akv.at/insolvenz/1560478-thomas-kostal-verlassenschaft-nach-dem-am-22-09-2026-br-verstorbenen"/>
-    <id>https://www.akv.at/insolvenz/1560478-thomas-kostal-verlassenschaft-nach-dem-am-22-09-2026-br-verstorbenen</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="Niederösterreich"/>
-    <summary>Eröffnung: 03.12.2026 · 14 S 165/26v · Landesgericht St. Pölten</summary>
-  </entry>
-  <entry>
-    <title>Richard Filipovic, Gastgewerbe</title>
-    <link href="https://www.akv.at/insolvenz/1560458-richard-filipovic-gastgewerbe"/>
-    <id>https://www.akv.at/insolvenz/1560458-richard-filipovic-gastgewerbe</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="Niederösterreich"/>
-    <summary>Eröffnung: 03.12.2026 · 36 S 193/26p · Landesgericht Korneuburg</summary>
-  </entry>
-  <entry>
-    <title>H2 Fassaden GmbH</title>
-    <link href="https://www.akv.at/insolvenz/1560452-h2-fassaden-gmbh"/>
-    <id>https://www.akv.at/insolvenz/1560452-h2-fassaden-gmbh</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="Steiermark"/>
-    <summary>Eröffnung: 03.12.2026 · 25 S 221/26a · Landesgericht für ZRS Graz Abt. 25</summary>
   </entry>
 </feed>
