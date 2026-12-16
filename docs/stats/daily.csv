@@ -608,7 +608,7 @@ datum,bundesland,rechtsform,anzahl
 2026-12-15,Burgenland,OG,1
 2026-12-15,Kärnten,GmbH,1
 2026-12-15,Niederösterreich,Einzelperson,3
-2026-12-15,Niederösterreich,GmbH,1
+2026-12-15,Niederösterreich,GmbH,4
 2026-12-15,Niederösterreich,e.U.,2
 2026-12-15,Oberösterreich,Einzelperson,1
 2026-12-15,Oberösterreich,GmbH,2
@@ -619,6 +619,19 @@ datum,bundesland,rechtsform,anzahl
 2026-12-15,Wien,Einzelperson,1
 2026-12-15,Wien,GmbH,3
 2026-12-15,Wien,e.U.,1
+2026-12-16,Burgenland,Einzelperson,1
+2026-12-16,Burgenland,e.U.,1
+2026-12-16,Kärnten,Einzelperson,1
+2026-12-16,Kärnten,Privatstiftung,1
+2026-12-16,Niederösterreich,Einzelperson,1
+2026-12-16,Niederösterreich,GmbH,1
+2026-12-16,Niederösterreich,GmbH & Co KG,1
+2026-12-16,Oberösterreich,Einzelperson,2
+2026-12-16,Oberösterreich,GmbH,1
+2026-12-16,Oberösterreich,e.U.,1
+2026-12-16,Vorarlberg,Einzelperson,2
+2026-12-16,Wien,Einzelperson,1
+2026-12-16,Wien,GmbH,3
 2027-11-18,Wien,GmbH,1
 2027-12-03,Niederösterreich,GmbH,1
 2027-12-03,Niederösterreich,Verlassenschaft,1
