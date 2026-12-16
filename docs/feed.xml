@@ -5,7 +5,7 @@
   <link rel="self" href="https://8bpgrr7n74-bit.github.io/akv-feed/feed.xml"/>
   <id>https://www.akv.at/insolvenzticker</id>
   <author><name>AKV EUROPA</name></author>
-  <updated>2026-12-15T14:02:09Z</updated>
+  <updated>2026-12-16T06:59:47Z</updated>
   <entry>
     <title>re.Carbn Tech GmbH</title>
     <link href="https://www.akv.at/insolvenz/1561358-re-carbn-tech-gmbh"/>
@@ -15,12 +15,44 @@
     <summary>Eröffnung: 14.12.2027 · 36 S 200/26t · Landesgericht Korneuburg</summary>
   </entry>
   <entry>
+    <title>Thomas Georg Eder, Helikopter Tours und Thermopool</title>
+    <link href="https://www.akv.at/insolvenz/1561720-thomas-georg-eder-helikopter-tours-und-thermopool"/>
+    <id>https://www.akv.at/insolvenz/1561720-thomas-georg-eder-helikopter-tours-und-thermopool</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Niederösterreich"/>
+    <summary>Eröffnung: 15.12.2026 · 9 S 61/26g · Landesgericht Krems an der Donau</summary>
+  </entry>
+  <entry>
+    <title>E&amp;E Holding GmbH</title>
+    <link href="https://www.akv.at/insolvenz/1561712-eunde-holding-gmbh"/>
+    <id>https://www.akv.at/insolvenz/1561712-eunde-holding-gmbh</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Oberösterreich"/>
+    <summary>Eröffnung: 15.12.2026 · 20 S 127/26s · Landesgericht Wels</summary>
+  </entry>
+  <entry>
+    <title>Leopold Halling Gesellschaft m.b.H.</title>
+    <link href="https://www.akv.at/insolvenz/1561708-leopold-halling-gesellschaft-m-b-h"/>
+    <id>https://www.akv.at/insolvenz/1561708-leopold-halling-gesellschaft-m-b-h</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Wien"/>
+    <summary>Eröffnung: 15.12.2026 · 9 S 163/26y · Handelsgericht Wien</summary>
+  </entry>
+  <entry>
     <title>Werner Andreas Freilinger</title>
     <link href="https://www.akv.at/insolvenz/1561707-werner-andreas-freilinger"/>
     <id>https://www.akv.at/insolvenz/1561707-werner-andreas-freilinger</id>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="Oberösterreich"/>
     <summary>Eröffnung: 15.12.2026 · 49 S 40/26k · Landesgericht Wels</summary>
+  </entry>
+  <entry>
+    <title>Projekterrichtungsgesellschaft Schillerplatz 7 GmbH &amp; Co KG</title>
+    <link href="https://www.akv.at/insolvenz/1561706-projekterrichtungsgesellschaft-schillerplatz-7-gmbh-und-co-kg"/>
+    <id>https://www.akv.at/insolvenz/1561706-projekterrichtungsgesellschaft-schillerplatz-7-gmbh-und-co-kg</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Steiermark"/>
+    <summary>Eröffnung: 15.12.2026 · 25 S 241/26t · Landesgericht für ZRS Graz Abt. 25</summary>
   </entry>
   <entry>
     <title>N+N Getränke GmbH</title>
@@ -773,37 +805,5 @@
     <updated>2026-12-07T00:00:00Z</updated>
     <category term="Oberösterreich"/>
     <summary>Eröffnung: 07.12.2026 · 17 S 52/26t · Landesgericht Ried im Innkreis</summary>
-  </entry>
-  <entry>
-    <title>KMPJ Estates GmbH</title>
-    <link href="https://www.akv.at/insolvenz/1560797-kmpj-estates-gmbh"/>
-    <id>https://www.akv.at/insolvenz/1560797-kmpj-estates-gmbh</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <category term="Wien"/>
-    <summary>Eröffnung: 07.12.2026 · 2 S 187/26a · Handelsgericht Wien</summary>
-  </entry>
-  <entry>
-    <title>con felicita GmbH</title>
-    <link href="https://www.akv.at/insolvenz/1560796-con-felicita-gmbh"/>
-    <id>https://www.akv.at/insolvenz/1560796-con-felicita-gmbh</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <category term="Wien"/>
-    <summary>Eröffnung: 07.12.2026 · 3 S 139/26z · Handelsgericht Wien</summary>
-  </entry>
-  <entry>
-    <title>Tretivu Projektentwicklung GmbH</title>
-    <link href="https://www.akv.at/insolvenz/1560794-tretivu-projektentwicklung-gmbh"/>
-    <id>https://www.akv.at/insolvenz/1560794-tretivu-projektentwicklung-gmbh</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <category term="Wien"/>
-    <summary>Eröffnung: 07.12.2026 · 38 S 163/26m · Handelsgericht Wien</summary>
-  </entry>
-  <entry>
-    <title>ME Transport Service KG</title>
-    <link href="https://www.akv.at/insolvenz/1560786-me-transport-service-kg"/>
-    <id>https://www.akv.at/insolvenz/1560786-me-transport-service-kg</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <category term="Wien"/>
-    <summary>Eröffnung: 07.12.2026 · 9 S 155/26x · Handelsgericht Wien</summary>
   </entry>
 </feed>
