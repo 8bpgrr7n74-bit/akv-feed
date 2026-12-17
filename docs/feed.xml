@@ -5,7 +5,39 @@
   <link rel="self" href="https://8bpgrr7n74-bit.github.io/akv-feed/feed.xml"/>
   <id>https://www.akv.at/insolvenzticker</id>
   <author><name>AKV EUROPA</name></author>
-  <updated>2026-12-17T13:18:46Z</updated>
+  <updated>2026-12-17T19:04:45Z</updated>
+  <entry>
+    <title>Eyad Dora</title>
+    <link href="https://www.akv.at/insolvenz/1562071-eyad-dora"/>
+    <id>https://www.akv.at/insolvenz/1562071-eyad-dora</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="Wien"/>
+    <summary>Eröffnung: 17.12.2026 · 4 S 174/26d · Handelsgericht Wien</summary>
+  </entry>
+  <entry>
+    <title>Sapori Tricolore GmbH</title>
+    <link href="https://www.akv.at/insolvenz/1562068-sapori-tricolore-gmbh"/>
+    <id>https://www.akv.at/insolvenz/1562068-sapori-tricolore-gmbh</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="Oberösterreich"/>
+    <summary>Eröffnung: 17.12.2026 · 13 S 72/26x · Landesgericht Linz</summary>
+  </entry>
+  <entry>
+    <title>LD Projekt GmbH</title>
+    <link href="https://www.akv.at/insolvenz/1562066-ld-projekt-gmbh"/>
+    <id>https://www.akv.at/insolvenz/1562066-ld-projekt-gmbh</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="Wien"/>
+    <summary>Eröffnung: 17.12.2026 · 3 S 143/26p · Handelsgericht Wien</summary>
+  </entry>
+  <entry>
+    <title>Black Jet Transfer FlexCo</title>
+    <link href="https://www.akv.at/insolvenz/1562064-black-jet-transfer-flexco"/>
+    <id>https://www.akv.at/insolvenz/1562064-black-jet-transfer-flexco</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="Niederösterreich"/>
+    <summary>Eröffnung: 17.12.2026 · 10 S 114/26g · Landesgericht Wiener Neustadt</summary>
+  </entry>
   <entry>
     <title>Wohnprojekt Bau GmbH</title>
     <link href="https://www.akv.at/insolvenz/1562059-wohnprojekt-bau-gmbh"/>
@@ -125,6 +157,22 @@
     <updated>2026-12-17T00:00:00Z</updated>
     <category term="Steiermark"/>
     <summary>Eröffnung: 17.12.2026 · 25 S 243/26m · Landesgericht für ZRS Graz Abt. 25</summary>
+  </entry>
+  <entry>
+    <title>VMT Capital II GmbH</title>
+    <link href="https://www.akv.at/insolvenz/1561282-vmt-capital-ii-gmbh"/>
+    <id>https://www.akv.at/insolvenz/1561282-vmt-capital-ii-gmbh</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="Wien"/>
+    <summary>Eröffnung: 17.12.2026 · 5 S 191/26m · Handelsgericht Wien</summary>
+  </entry>
+  <entry>
+    <title>VMT Capital GmbH</title>
+    <link href="https://www.akv.at/insolvenz/1561179-vmt-capital-gmbh"/>
+    <id>https://www.akv.at/insolvenz/1561179-vmt-capital-gmbh</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="Wien"/>
+    <summary>Eröffnung: 17.12.2026 · 5 S 190/26i · Handelsgericht Wien</summary>
   </entry>
   <entry>
     <title>Astrit Tahiri, Inh. d. Tahiri-Bau e.U., FN 656733i</title>
@@ -757,53 +805,5 @@
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="Niederösterreich"/>
     <summary>Eröffnung: 11.12.2026 · 36 S 198/26y · Landesgericht Korneuburg</summary>
-  </entry>
-  <entry>
-    <title>Emel Bursa, Güterbeförderung</title>
-    <link href="https://www.akv.at/insolvenz/1561239-emel-bursa-gueterbefoerderung"/>
-    <id>https://www.akv.at/insolvenz/1561239-emel-bursa-gueterbefoerderung</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Vorarlberg"/>
-    <summary>Eröffnung: 11.12.2026 · 13 S 86/26s · Landesgericht Feldkirch</summary>
-  </entry>
-  <entry>
-    <title>GA Sonnengarten GmbH</title>
-    <link href="https://www.akv.at/insolvenz/1561232-ga-sonnengarten-gmbh"/>
-    <id>https://www.akv.at/insolvenz/1561232-ga-sonnengarten-gmbh</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Steiermark"/>
-    <summary>Eröffnung: 11.12.2026 · 26 S 17/26h · Landesgericht für ZRS Graz Abt. 26</summary>
-  </entry>
-  <entry>
-    <title>Glavassevich Wintergärtner GmbH</title>
-    <link href="https://www.akv.at/insolvenz/1561129-glavassevich-wintergaertner-gmbh"/>
-    <id>https://www.akv.at/insolvenz/1561129-glavassevich-wintergaertner-gmbh</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Steiermark"/>
-    <summary>Eröffnung: 11.12.2026 · 27 S 231/26m · Landesgericht für ZRS Graz Abt. 27</summary>
-  </entry>
-  <entry>
-    <title>Wärme-Technik Gesellschaft mbH</title>
-    <link href="https://www.akv.at/insolvenz/1559483-waerme-technik-gesellschaft-mbh"/>
-    <id>https://www.akv.at/insolvenz/1559483-waerme-technik-gesellschaft-mbh</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Oberösterreich"/>
-    <summary>Eröffnung: 11.12.2026 · 17 S 126/26t · Landesgericht Linz</summary>
-  </entry>
-  <entry>
-    <title>Leoben Mühltalerstraße 1 Projektentwicklungs GmbH &amp; Co KG</title>
-    <link href="https://www.akv.at/insolvenz/1561285-leoben-muehltalerstrasse-1-projektentwicklungs-gmbh-und-co-kg"/>
-    <id>https://www.akv.at/insolvenz/1561285-leoben-muehltalerstrasse-1-projektentwicklungs-gmbh-und-co-kg</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Steiermark"/>
-    <summary>Eröffnung: 10.12.2026 · 27 S 234/26b · Landesgericht für ZRS Graz Abt. 27</summary>
-  </entry>
-  <entry>
-    <title>KIIN United GmbH</title>
-    <link href="https://www.akv.at/insolvenz/1561167-kiin-united-gmbh"/>
-    <id>https://www.akv.at/insolvenz/1561167-kiin-united-gmbh</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Steiermark"/>
-    <summary>Eröffnung: 10.12.2026 · 18 S 70/26h · Landesgericht Leoben Abt. 18</summary>
   </entry>
 </feed>
