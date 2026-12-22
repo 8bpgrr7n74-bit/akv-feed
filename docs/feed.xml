@@ -5,7 +5,15 @@
   <link rel="self" href="https://8bpgrr7n74-bit.github.io/akv-feed/feed.xml"/>
   <id>https://www.akv.at/insolvenzticker</id>
   <author><name>AKV EUROPA</name></author>
-  <updated>2026-12-22T01:31:50Z</updated>
+  <updated>2026-12-22T09:02:20Z</updated>
+  <entry>
+    <title>Markus Jokesz, Gastwirt</title>
+    <link href="https://www.akv.at/insolvenz/1562409-markus-jokesz-gastwirt"/>
+    <id>https://www.akv.at/insolvenz/1562409-markus-jokesz-gastwirt</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="Niederösterreich"/>
+    <summary>Eröffnung: 21.12.2026 · 11 S 152/26b · Landesgericht Wiener Neustadt</summary>
+  </entry>
   <entry>
     <title>Hisen Lutfija</title>
     <link href="https://www.akv.at/insolvenz/1562405-hisen-lutfija"/>
@@ -797,13 +805,5 @@
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="Oberösterreich"/>
     <summary>Eröffnung: 15.12.2026 · 14 S 46/26a · Landesgericht Steyr</summary>
-  </entry>
-  <entry>
-    <title>Idris Omar, Frisörsalons</title>
-    <link href="https://www.akv.at/insolvenz/1561680-idris-omar-frisoersalons"/>
-    <id>https://www.akv.at/insolvenz/1561680-idris-omar-frisoersalons</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Niederösterreich"/>
-    <summary>Eröffnung: 15.12.2026 · 36 S 203/26h · Landesgericht Korneuburg</summary>
   </entry>
 </feed>
