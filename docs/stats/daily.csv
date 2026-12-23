@@ -666,9 +666,9 @@ datum,bundesland,rechtsform,anzahl
 2026-12-22,Kärnten,Einzelperson,1
 2026-12-22,Kärnten,GmbH,1
 2026-12-22,Kärnten,e.U.,1
-2026-12-22,Niederösterreich,GmbH,3
+2026-12-22,Niederösterreich,GmbH,4
 2026-12-22,Niederösterreich,e.U.,1
-2026-12-22,Oberösterreich,Einzelperson,3
+2026-12-22,Oberösterreich,Einzelperson,4
 2026-12-22,Oberösterreich,OG,1
 2026-12-22,Salzburg,Verlassenschaft,1
 2026-12-22,Steiermark,Einzelperson,2
@@ -678,6 +678,10 @@ datum,bundesland,rechtsform,anzahl
 2026-12-22,Tirol,GmbH,1
 2026-12-22,Vorarlberg,Einzelperson,1
 2026-12-22,Wien,GmbH,2
+2026-12-23,Burgenland,GmbH,2
+2026-12-23,Niederösterreich,GmbH,1
+2026-12-23,Niederösterreich,KG,1
+2026-12-23,Vorarlberg,Einzelperson,1
 2027-11-18,Wien,GmbH,1
 2027-12-03,Niederösterreich,GmbH,1
 2027-12-03,Niederösterreich,Verlassenschaft,1
