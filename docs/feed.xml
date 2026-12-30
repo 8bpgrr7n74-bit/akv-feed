@@ -5,7 +5,23 @@
   <link rel="self" href="https://8bpgrr7n74-bit.github.io/akv-feed/feed.xml"/>
   <id>https://www.akv.at/insolvenzticker</id>
   <author><name>AKV EUROPA</name></author>
-  <updated>2026-12-30T01:57:37Z</updated>
+  <updated>2026-12-30T09:26:46Z</updated>
+  <entry>
+    <title>P. Holon Bau GmbH</title>
+    <link href="https://www.akv.at/insolvenz/1563194-p-holon-bau-gmbh"/>
+    <id>https://www.akv.at/insolvenz/1563194-p-holon-bau-gmbh</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <category term="Niederösterreich"/>
+    <summary>Eröffnung: 30.12.2026 · 14 S 188/26a · Landesgericht St. Pölten</summary>
+  </entry>
+  <entry>
+    <title>Ellwood Entlicher, Gastgewerbe</title>
+    <link href="https://www.akv.at/insolvenz/1563136-ellwood-entlicher-gastgewerbe"/>
+    <id>https://www.akv.at/insolvenz/1563136-ellwood-entlicher-gastgewerbe</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <category term="Niederösterreich"/>
+    <summary>Eröffnung: 30.12.2026 · 14 S 189/26y · Landesgericht St. Pölten</summary>
+  </entry>
   <entry>
     <title>Friction Process Solutions GmbH</title>
     <link href="https://www.akv.at/insolvenz/1563096-friction-process-solutions-gmbh"/>
@@ -789,21 +805,5 @@
     <updated>2026-12-18T00:00:00Z</updated>
     <category term="Salzburg"/>
     <summary>Eröffnung: 18.12.2026 · 44 S 50/26s · Landesgericht Salzburg</summary>
-  </entry>
-  <entry>
-    <title>Ricardo Ruben Opris, Inh. der Creative Prompt. Trockenbau e.U.</title>
-    <link href="https://www.akv.at/insolvenz/1562179-ricardo-ruben-opris-inh-der-creative-prompt-trockenbau-e-u"/>
-    <id>https://www.akv.at/insolvenz/1562179-ricardo-ruben-opris-inh-der-creative-prompt-trockenbau-e-u</id>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="Steiermark"/>
-    <summary>Eröffnung: 18.12.2026 · 26 S 18/26f · Landesgericht für ZRS Graz Abt. 26</summary>
-  </entry>
-  <entry>
-    <title>Andreas Hold</title>
-    <link href="https://www.akv.at/insolvenz/1562177-andreas-hold"/>
-    <id>https://www.akv.at/insolvenz/1562177-andreas-hold</id>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="Steiermark"/>
-    <summary>Eröffnung: 18.12.2026 · 25 S 245/26f · Landesgericht für ZRS Graz Abt. 25</summary>
   </entry>
 </feed>
